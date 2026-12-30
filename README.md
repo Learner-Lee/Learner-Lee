@@ -1,38 +1,45 @@
-![](assets/Bottom_up.svg)
-
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=6366F1&center=true&width=560&lines=Hi%2C+I'm+Alen+%F0%9F%91%8B;Data+Mining+%C2%B7+ML+%C2%B7+Big+Data+Pipelines;I+build+models+that+actually+ship." alt="Typing SVG" />
-</div>
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B4965,100:2C5282&height=150&section=header&text=Alen%20Li%20(Xiangqian%20Li)&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=AI%20Data%20Engineering%20%7C%20Multimodal%20Pipelines%20%7C%20Data%20Warehousing%20%26%20AI%20Automation&descAlignY=62&descSize=15" width="100%"/>
 
-<p align="center">
-  Currently: <b>M.Sc. AI @ HKEdUHK</b> · Previously: <b>Big Data Intern @ Google Beijing</b>
+<p>
+  <strong>Research Assistant @ EdUHK</strong> (MSc AI, Distinction &amp; Dean's Honour List) ·
+  <strong>Previously:</strong> AI Data Intern @ Lemuluo · Big Data Intern @ Duwell · Big Data Intern @ Google (Remote)
 </p>
+
+<p>
+  📍 Hong Kong / Shenzhen &nbsp;·&nbsp;
+  🌐 <a href="https://web.alenli.cn/about"><strong>Live Portfolio &amp; Tools</strong></a> &nbsp;·&nbsp;
+  💼 <a href="https://www.linkedin.com/in/lixiangqian"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
+  ✉️ <a href="mailto:lixiangqian2003@gmail.com"><strong>Email</strong></a>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/vLLM-1B4965?style=flat-square" />
+  <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" />
+  <img src="https://img.shields.io/badge/ClickHouse-FFCC01?style=flat-square&logo=clickhouse&logoColor=black" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
+</p>
+
+<p>
+  <code>AWS Certified AI Practitioner</code> ·
+  <code>Microsoft Power BI Data Analyst Associate</code> ·
+  <code>Dean's Honour List (EdUHK)</code> ·
+  <code>Top 1% Outstanding Thesis</code>
+</p>
+
+</div>
 
 ---
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hadoop-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black" />
-  <img src="https://img.shields.io/badge/Hive-FDEE21?style=flat-square&logo=apachehive&logoColor=black" />
-  <img src="https://img.shields.io/badge/Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-</p>
 
-<p align="center">
-  <code>AWS Certified AI Practitioner</code> · <code>Microsoft Power BI Associate</code> · <code>Codility Gold</code> · <code>蓝桥杯省二</code> · <code>GPA 3.64 TOP 3%</code>
-</p>
+### What I Build
 
-
-
-<div align="center">
-  <a href="https://web.alenli.cn/"><img src="https://img.shields.io/badge/🌐_Blog-web.alenli.cn-6366f1?style=flat-square" /></a>
-  &nbsp;
-  <a href="https://github.com/Alen-Li"><img src="https://img.shields.io/badge/GitHub-Alen--Li-181717?style=flat-square&logo=github" /></a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/lixiangqian"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin" /></a>
-</div>
+- **Multimodal AI Data Pipelines & Evaluation**: Multi-GPU `vLLM` inference (`8×L40` / `8×H20`) across VLMs (`Qwen3-VL`, `Qwen3.8`, `Gemma 4` Judge), human-in-the-loop annotation/arbitration platforms, and `YOLO v8 + SAM + VLM` video pre-annotation loops (**63% → 92% accuracy**, **3× throughput**).
+- **Production Data Warehousing & Performance Tuning**: SQL governance across **200+ DWD tables (40B+ rows)**, chunked Parquet processing for **571M-row UCSD Amazon Reviews**, and full-stack `Spark + Hive + ClickHouse + PostgreSQL + Airflow` benchmarking (**20.3×** small-file speedup, **254×** PG index speedup).
+- **Pragmatic AI Automation & Shipped Utilities**: LLM function-calling reporting workflows (**25 min → 1–2 min**), cost-controlled two-stage filtering funnels (`papers-sub`), and live web utilities at **[web.alenli.cn/about](https://web.alenli.cn/about)** (`PDF-Tools`, Go 5 GiB `FarDrop`, WebRTC `QuickDrop`, `AI-Sub`).
