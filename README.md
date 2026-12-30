@@ -1,18 +1,20 @@
+![](assets/Bottom_up.svg)
+
 <div align="center">
 
-<h1>Alen Li (Xiangqian Li)</h1>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=6366F1&center=true&width=560&lines=Hi%2C+I'm+Alen+%F0%9F%91%8B;Data+Mining+%C2%B7+ML+%C2%B7+Big+Data+Pipelines;I+build+models+that+actually+ship." alt="Typing SVG" />
+
 <p><strong>AI Data Engineering · Multimodal Pipelines · Data Warehousing &amp; AI Automation</strong></p>
 
 <p>
-  <strong>Research Assistant @ EdUHK</strong> (MSc AI, Distinction &amp; Dean's Honour List) ·
+  <strong>Currently:</strong> Research Assistant @ EdUHK (MSc AI, Distinction &amp; Dean's Honour List) ·
   <strong>Previously:</strong> AI Data Intern @ Lemuluo · Big Data Intern @ Duwell · Big Data Intern @ Google (Remote)
 </p>
 
 <p>
   📍 Hong Kong / Shenzhen &nbsp;·&nbsp;
-  🌐 <a href="https://web.alenli.cn/about"><strong>Live Portfolio &amp; Tools</strong></a> &nbsp;·&nbsp;
-  💼 <a href="https://www.linkedin.com/in/lixiangqian"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
-  ✉️ <a href="mailto:lixiangqian2003@gmail.com"><strong>Email</strong></a>
+  🌐 <a href="https://web.alenli.cn/about"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
+  💼 <a href="https://www.linkedin.com/in/lixiangqian"><strong>LinkedIn</strong></a>
 </p>
 
 <p>
