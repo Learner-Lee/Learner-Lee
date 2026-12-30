@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B4965,100:2C5282&height=150&section=header&text=Alen%20Li%20(Xiangqian%20Li)&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=AI%20Data%20Engineering%20%7C%20Multimodal%20Pipelines%20%7C%20Data%20Warehousing%20%26%20AI%20Automation&descAlignY=62&descSize=15" width="100%"/>
+<h1>Alen Li (Xiangqian Li)</h1>
+<p><strong>AI Data Engineering · Multimodal Pipelines · Data Warehousing &amp; AI Automation</strong></p>
 
 <p>
   <strong>Research Assistant @ EdUHK</strong> (MSc AI, Distinction &amp; Dean's Honour List) ·
