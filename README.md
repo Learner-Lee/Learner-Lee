@@ -13,8 +13,7 @@
 
 <p>
   📍 Hong Kong / Shenzhen &nbsp;·&nbsp;
-  🌐 <a href="https://web.alenli.cn/about"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
-  💼 <a href="https://www.linkedin.com/in/lixiangqian"><strong>LinkedIn</strong></a>
+  🌐 <a href="https://web.alenli.cn/about"><strong>Portfolio</strong></a>
 </p>
 
 <p>
